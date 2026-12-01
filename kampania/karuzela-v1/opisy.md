@@ -29,7 +29,7 @@ mytravelcast.com shows you on a map when to go: month by month, in 170+ countrie
 Free, no sign-up: https://mytravelcast.com
 Follow us on Instagram and Facebook.
 
-Alt: 1 "Timing first. Then the ticket." World map rating travel dates (April, general style) over a turquoise beach. 2 "When to go?" World map for July and the sun & chill style with a legend from ideal to unsafe. 3 "Visa?" Visa map for a US passport with a legend: visa-free, eTA, e-Visa, visa on arrival, embassy visa. 4 "Cheap or pricey?" Cost map compared with the United States (US = 100). 5 "Plus:" Destination Ranking, Trip Ideas, Compass travel guides. 6 "Check your dates" mytravelcast.com, free, no sign-up.
+Alt: 1 "Timing first. Then the ticket." World map rating travel dates (April, general style) over a turquoise beach. 2 "When to go?" World map for April and the sun & chill style with a legend from ideal to unsafe. 3 "Visa?" Visa map for a US passport with a legend: visa-free, eTA, e-Visa, visa on arrival, embassy visa. 4 "Cheap or pricey?" Cost map compared with the United States (US = 100). 5 "Plus:" Destination Ranking, Trip Ideas, Compass travel guides. 6 "Check your dates" mytravelcast.com, free, no sign-up.
 
 ## ES (IGP-ES-1..6) – español de España (visado, billete, costes)
 Primero la fecha. Después el billete.
